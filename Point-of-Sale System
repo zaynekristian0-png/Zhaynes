@@ -1,0 +1,2451 @@
+Security Module
+
+Login & Register v1
+
+<i class="fas fa-angle-left right"></i>
+
+</p>
+
+</a>
+
+<ul class="nav nav-treeview">
+
+<li class="nav-item">
+
+<a href="pages/examples/login.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Login v1</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/register.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Register v1</p>
+
+</a>
+
+<!!/>
+
+<li class="nav-item">
+
+<a href="pages/examples/forgot-password.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Forgot Password v1</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/recover-password.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Recover Password v1</p>
+
+</a>
+
+</li>
+
+</ul>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>
+
+Login & Register v2
+
+<i class="fas fa-angle-left right"></i>
+
+</p>
+
+</a>
+
+<ul class="nav nav-treeview">
+
+<li class="nav-item">
+
+<a href="pages/examples/login-v2.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Login v2</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/register-v2.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Register v2</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/forgot-password-v2.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Forgot Password v2</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/recover-password-v2.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Recover Password v2</p>
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/lockscreen.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Lockscreen</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/legacy-user-menu.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Legacy User Menu</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/language-menu.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Language Menu</p>
+
+</a>
+
+<li>
+
+<li class="nav-item">
+
+<a href="pages/examples/404.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Error 404</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/500.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Error 500</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/pace.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Pace</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/examples/blank.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Blank Page</p>
+
+</a>
+
+<!!/>
+
+<li class="nav-item">
+
+<a href="starter.html" class="nav-link">
+
+<< class="far fa-circle nav-icon"></i>
+
+<p>Starter Page</p>
+
+</a>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="nav-icon fas fa-search"></i>
+
+<p>
+
+Search
+
+<i class="fas fa-angle-left right"></i>
+
+</p>
+
+</a>
+
+<ul class="nav nav-treeview">
+
+<li class="nav-item">
+
+<a href="pages/search/simple.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Simple Search</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="pages/search/enhanced.html" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Enhanced</p>
+
+</a>
+
+=</li>
+
+</ul>
+
+<li class="nav-header">MISCELLANEOUS</li>
+
+<li class="nav-item">
+
+<a href="https://adminlte.io/docs/3.1/" class="nav-link">
+
+<i class="nav-icon fas fa-file"></i>
+
+<p>Documentation</p>
+
+</a>
+
+<!!/>
+
+<li class="nav-header">MULTI LEVEL EXAMPLE</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="fas fa-circle nav-icon"></i>
+
+<p>Level 1</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="nav-icon fas fa-circle"></i>
+
+<p>
+
+Level 1
+
+<i class="right fas fa-angle-left"></i>
+
+</p>
+
+</a>
+
+<ul class="nav nav-treeview">
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Level 2</p>
+
+</a>
+</li>
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>
+
+Level 2
+
+<i class="right fas fa-angle-left"></i>
+
+</p>
+
+</a>
+
+<ul class="nav nav-treeview">
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-dot-circle nav-icon"></i>
+
+<p>Level 3</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-dot-circle nav-icon"></i>
+
+<p>Level 3</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-dot-circle nav-icon"></i>
+
+<p>Level 3</p>
+
+</a>
+</il>
+</ul>
+</il>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="far fa-circle nav-icon"></i>
+
+<p>Level 2</p>
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="fas fa-circle nav-icon"></i>
+
+<p>Level 1</p>
+
+</a>
+
+</li>
+
+<li class="nav-header">LABELS</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="nav-icon far fa-circle text-danger"></i>
+
+<p class="text">Important</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="nav-icon far fa-circle text-warning"></i>
+
+<p>Warning</p>
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a href="#" class="nav-link">
+
+<i class="nav-icon far fa-circle text-info"></i>
+
+<p>Informational</p>
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+<!--/.sidebar-menu -->
+
+</div>
+
+<!-- /.sidebar -->
+
+</aside>
+
+<Content Wrapper. Contains page content -->
+
+<div class="content-wrapper iframe-mode" data-widget="iframe" data-loading-screen="750">
+
+<div class="nav navbar navbar-expand-lg navbar-white navbar-light border-bottom p-0">
+
+<a class="nav-link bg-danger" href="#" data-widget="iframe-close">Close</a>
+
+<a class="nav-link bg-light" href="#" data-widget="iframe-scrollleft"><i class="fas fa-angle-double-left"></i></a>
+
+<ul class="navbar-nav" role="tablist"></ul>
+
+<a class="nav-link bg-light" href="#" data-widget="iframe-scrollright"><i class="fas fa-angle-double-right"></i></a>
+
+<a class="nav-link bg-light" href="#" data-widget="iframe-fullscreen"><i class="fas fa-expand"></i></a>
+
+</div>
+
+<div class="tab-content">
+
+<div class="tab-empty">
+
+<h2 class="display-4">No tab selected!</h2>
+
+</div>
+
+<div class="tab-loading">
+
+<div>
+
+<h2 class="display-4">Tab is loading <i class="fa fa-sync fa-
+
+spin"> </i></h2>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!--/.content-wrapper -->
+
+<footer class="main-footer">
+
+<strong>Copyright &copy; 2014-2020 <a
+
+href="https://adminlte.io">AdminLTE.io</a>.</strong>
+
+All rights reserved.
+
+<div class="float-right d-none d-sm-inline-block">
+
+<b>Version</b> 3.1.0-rc
+
+</div>
+
+</footer>
+
+<!-- Control Sidebar -->
+
+<aside class="control-sidebar control-sidebar-dark">
+
+<!-- Control sidebar content goes here -->
+
+</aside>
+
+<!--/.control-sidebar -->
+
+</div>
+
+<!--/wrapper--->
+
+jQuery->
+
+<script src="plugins/jquery/jquery.min.js"></script>
+
+- jQuery UI 1.11.4 ->
+
+< script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+
+Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+
+<script>
+
+$.widget bridge('uibutton', $.ui.button)
+
+</script>
+
+<-Bootstrap 4 -->
+
+<script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+overlay Scrollbars -->
+
+<script
+
+src="plugins/overlay Scrollbars/js/jquery.overlay Scrollbars.min.js"></script>
+
+<!-- AdminLTE App ->
+
+<script src="dist/js/adminlte.js"></script>
+
+<<-AdminLTE for demo purposes -->
+
+<script src="dist/js/demo.js"></script>
+
+</body>
+
+</html>
+
+Monitoring Module
+
+<?php
+
+try{
+
+$pdo = new PDO("mysql:host=localhost; dbname=pos_db","root","");
+
+echo "connection Successful";
+
+catch(PDOException $f){
+
+echo $f->getmessage();
+
+//include_once"conectdb.php";
+
+session_start();
+
+SSESSION["useremail"]== OR $_SESSION["role"]=="user")(
+
+header("location.index.php");
+
+include once"header.php":
+
+(isset($_POST["btnaddproduct"]))
+
+Sproductname=$ POST["txtpname":
+
+$category=$ POST["txtselect_option"];
+
+Spurchaseprice=$_POST["txtprice"];
+
+$stock=$_POST["txtstock"];
+
+$description=$_POST["txtdesc"];
+
+$insert=$pdo->prepare("insert
+
+tbl_product(pname.pcategory, saleprice,pstock,pdescription) values(pname, pcategory, saleprice, pstock, :pdescription)");
+
+$insert->bindParam(":pname", $productname);
+
+$insert->bindParam(":pcategory", $category);
+
+$insert->bindParam(": saleprice", $purchaseprice);
+
+$insert->bindParam(":pstock", $stock);
+
+Sinsert->bindParam(":pdescription", $description);
+
+if($insert->execute()){
+
+echo
+
+"<script type='text/javascript'>
+
+jQuery(function validation(){
+
+Swal.fire({
+
+position: 'center',
+
+icon 'success',
+
+title: 'Added,
+
+text: 'product added succesfully',
+
+showConfirmButton: false,
+
+timer: 3000
+
+})
+
+});
+
+</script>";
+}
+}
+
+<-- Content Wrapper. Contains page content -->
+
+<div class="content-wrapper">
+
+<<-- Content Header (Page header) -->
+
+<!-- Content Header (Page header) -->
+
+<section class="content-header">
+
+<div class="container-fluid">
+
+<div class="row mb-2">
+
+<div class="col-sm-6">
+
+<h1 class="m-0">Add Products</h1>
+
+</div><!--/.col -->
+
+<div class="col-sm-6">
+
+<ol class="breadcrumb float-sm-right">
+
+<i class="breadcrumb-item"><a href="logout.php">LOGOUT</a></li>
+
+<li class="breadcrumb-item active">Admin Dashboard</li>
+
+</ol>
+
+</div><!-- /.col-->
+
+</div><!--/.row -->
+
+</div><!--/.container-fluid -->
+
+</section>
+
+<!-- Main content -->
+
+<section class="content container-fluid">
+
+<div class="row">
+
+<!-- left column -->
+
+<div class="col-md-6">
+
+<!-- general form elements -->
+
+<div class="card card-success">
+
+<div class="card-header">
+
+<h3 class="card-title"><a href="productlist.php"
+
+class="btn btn-primary" role="button" >
+
+Back To Product List
+
+</a></h3>
+
+</div>
+
+<!-/.card-header -->
+
+<!-- form start ->
+
+<form action="" method="post">
+
+<div class="card-body">
+
+<div class="form-group">
+
+<label>Items Name</label>
+
+<input type="text"
+
+id="exampleInputEmail1"
+
+class="form-control" placeholder="Enter Name" name="txtpname">
+
+</div>
+
+<div class="form-group">
+
+<label>Category</label>
+
+<select class="form-control" placeholder="Choose category to bind"
+
+name="txtselect_option" required>
+
+<option value=""" disabled selected>Select Category</option>
+
+<?php
+
+$select=$pdo->prepare("select "from tbl_category order by catid desc");
+
+$select->execute();
+
+while($row=$select->fetch(PDO::FETCH_ASSOC)){
+
+extract($row)
+
+?>
+
+<option>
+
+<?php echo $row['category']; ?>
+
+</option>
+
+<?php
+
+}
+
+?>
+
+</select>
+
+</div>
+
+Maintenance Module
+
+<?php
+
+try {
+
+Spdo = new PDO("mysql:host=localhost;dbname=pos_db", "root", "");
+
+ } catch (PDOException $f) (
+
+echo St->getMessage();
+
+session start();
+
+f($SESSION["useremail"]OR $ SESSION["role"] = "user") {
+
+}
+
+header("location: index.php");
+
+include_once "header.php";
+
+Sid="
+
+if (isset($_GET['id'])) {
+$id = $_GET['id'];
+}
+
+$select = $pdo->prepare("select * from tbl_product where pid='$id");
+
+$select->execute();
+
+$row = $select->fetch(PDO::FETCH_ASSOC);
+
+$id_db = $row["pid"];
+
+$productname_db = $row["pname"];
+
+$category_db = $row["pcategory"];
+
+$base_price = $row["saleprice"]; // Use existing price as base price
+
+$stock_db = $row["pstock"];
+
+$description_db = $row["pdescription"];
+
+Sdiscount_value = isset($row["discount"]) ? $row["discount"]: 0;
+
+if (isset($_POST["btnupdateproduct"])) {
+
+$productname_txt = $_POST["txtpname"];
+
+Scategory_txt = $_POST["txtselect option":
+
+Sbase_price txt = $_POST["txtbaseprice"];
+
+$discount percentage isset($_POST["txtdiscount"]) ? $ POSTI Ixtdiscount"):
+0;
+
+Sfinal price txt = $_POST["txtfinalprice"]
+
+$new stock txt = lempty($_POST["txtnewstock"]) ?
+
+intval($ POST["txtnewstock"]): 0:
+
+$description_txt = $_POST["txtdesc"];
+
+Calculate total stock by adding the current stock and new stock
+
+Stotal_stock = $stock_db + $new_stock_txt;
+
+//Calculate stock change details
+
+$stock_before = $stock_db;
+
+Sstock_added = $new_stock_txt
+
+Sstock_after = $total_stock;
+
+// Update the query using existing columns
+
+Supdate = $pdo->prepare("UPDATE tbl_product SET pname=:pname, pcategory=:pcategory, saleprice:saleprice, discount= discount, pstock=:pstock, pdescription= pdescription WHERE pid=:id");
+
+Supdate->bindParam(":pname", $productname_txt);
+
+$update->bindParam(":pcategory", $category_txt);
+
+Supdate->bindParam(":saleprice", $final_price_txt);
+
+Supdate->bindParam(":discount", $discount_percentage);
+
+$update->bindParam(":pstock", $total_stock);
+
+Supdate->bindParam(":pdescription", Sdescription_txt);
+
+Supdate->bindParam(":id", $id_db);
+if (Supdate->execute()) {
+
+// Record the stock change details in stock history table
+
+if ($new stock txt > 0) {
+
+SstockHistoryQuery = $pdo->prepare("INSERT INTO stock history (product id, stock before, stock added, stock after, date time) VALUES (product id, stock before, stock added, stock after, NOW())");
+
+$stockHistory Query->bindParam(": product id", $id db);
+
+$stockHistory Query->bindParam(":stock_before", $stock_before):
+
+$stockHistory Query->bindParam(":stock_added", $stock_added);
+
+$stockHistory Query->bindParam(":stock_after", $stock_after);
+
+$stockHistoryQuery->execute();
+
+echo "<script type='text/javascript'>
+
+Swal.fire({
+
+});
+
+position: 'center',
+
+icon: 'success',
+
+title: 'Saved',
+
+text: 'Item Updated successfully',
+
+showConfirmButton: false,
+
+timer: 3000
+
+setTimeout(function() {
+
+window.location.href = 'productlist.php'; // Redirect to product list
+
+}, 3000); // Redirect after 3 seconds
+
+</script>";
+
+} else {
+
+echo "<script type='text/javascript'>
+
+
+if (Supdate->execute()) {
+
+// Record the stock change details in stock history table
+
+if ($new stock txt > 0) {
+
+SstockHistoryQuery = $pdo->prepare("INSERT INTO stock history (product id, stock before, stock added, stock after, date time) VALUES (product id, stock before, stock added, stock after, NOW())");
+
+$stockHistory Query->bindParam(": product id", $id db);
+
+$stockHistory Query->bindParam(":stock_before", $stock_before):
+
+$stockHistory Query->bindParam(":stock_added", $stock_added);
+
+$stockHistory Query->bindParam(":stock_after", $stock_after);
+
+$stockHistoryQuery->execute();
+
+echo "<script type='text/javascript'>
+
+Swal.fire({
+
+});
+
+position: 'center',
+
+icon: 'success',
+
+title: 'Saved',
+
+text: 'Item Updated successfully',
+
+showConfirmButton: false,
+
+timer: 3000
+
+setTimeout(function() {
+
+window.location.href = 'productlist.php'; // Redirect to product list
+
+}, 3000); // Redirect after 3 seconds
+
+</script>";
+
+} else {
+
+echo "<script type='text/javascript'>
+
+
+Swal.fire({
+
+});
+
+position: 'center'.
+
+icon 'error',
+
+title: 'Failed',
+
+text: 'Unable to Update item',
+
+showConfirmButton: false,
+
+timer: 3000
+
+</script>";
+
+ }
+}
+?>
+
+<<!-- Content Wrapper. Contains page content -->
+
+<div class="content-wrapper">
+
+<!-- Content Header (Page header) -->
+
+<section class="content-header">
+
+<div class="container-fluid">
+
+<div class="row mb-2">
+
+<div class="col-sm-6">
+
+<h1 class="m-0">Edit Products</h1>
+
+</div><!--/.col -->
+
+<div class="col-sm-6">
+
+<ol class="breadcrumb float-sm-right">
+
+<li class="breadcrumb-item"><a href="logout.php">LOGOUT</a></li>
+
+<li class="breadcrumb-item active">Admin Dashboard</li>
+
+</ol>
+
+</div><!--/.col -->   
+
+</div><!-/row -->
+
+</div><!--/.container-fluid -->
+
+</section>
+
+.. Main content -->
+
+<section class="content container-fluid">
+
+<div class="row">
+
+<-left column ->
+
+<div class="col-md-6">
+
+<!-- general form elements -->
+
+<div class="card card-warning">
+
+<div class="card-header">
+
+<h3 class="card-title">Enter New Details</h3>
+
+</div>
+
+<!--/card-header -->
+
+<!-- form start ->
+
+<form action="" method="post">
+
+<div class="card-body">
+
+<div class="form-group">
+
+<label>Items Name</label>
+
+<input type="text" class="form-control"
+
+id="exampleInputEmail1" name="txtpname" value="<?php echo
+
+Sproductname_db; ?>" required>
+
+</div>
+
+<div class="form-group">
+
+<label>Category</label>
+
+<select class="form-control" placeholder="Choose category to bind"
+
+name="txtselect_option" required>
+
+<option value="" disabled selected>Select Category</option>
+
+<?php
+
+$select = $pdo->prepare("select * from tbl_category order by catid
+
+desc");
+
+?>>
+
+$select->execute();
+
+while($row = $select->fetch(PDO::FETCH_ASSOC)){
+
+extract($row);
+
+?>
+
+<option <?php if($row['category'] == $category_db) echo 'selected';
+
+<?php echo $row['category']; ?>
+
+</option>
+
+<?php } ?>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label for="exampleInputPassword1">Price</label>
+
+<input type="text" class="form-control" id="base-price" value="<?php echo $base_price; ?>" name="txtbaseprice" required>
+
+</div>
+
+<div class="form-group">
+
+<label for="discount">Discount (%)</label>
+
+<input type="number" class="form-control" id="discount-percentage" name="txtdiscount" min="0" max="100" value="<?php echo $discount_value; ?>" placeholder="Enter discount percentage">
+
+</div>
+
+<div class="form-group">
+
+<label for="final-price">Final Price</label>
+
+<input type="text" class="form-control" id="final-price" name="txtfinalprice" readonly>
+
+</div>
+
+<div class="form-group">
+
+<label for="exampleInputPassword1">Current Stock</label>
+
+value="<?php echo $stock_db;
+
+? >" name="txtstock" readonly>
+
+</div>
+
+<div class="form-group">
+
+<label for="exampleInputPassword1">Add New Stock</label>
+
+<input type="text" class="form-control" value="" name="txtnewstock">
+
+</div>
+
+<div class="form-group">
+
+<label>Description</label>
+
+<textarea type="text" class="form-control" name="txtdesc"
+
+rows="4"><?php echo $description_db; ?></textarea>
+
+</div>
+
+</div>
+
+<!--/.card-body -->
+
+<div class="card-footer">
+
+<button type="submit" class="btn btn-warning" name="btnupdateproduct">Update Item</button>
+
+</div>
+
+</form>
+
+</div>
+
+<!-- /.card -->
+
+</div>
+
+<!--/.col (left) -->
+
+<!-- right column -->
+
+</div>
+
+</section>
+
+<-/content->
+
+</div>
+
+<!--/.content-wrapper -->
+
+<-Control Sidebar -->
+
+<aside class="control-sidebar control-sidebar-dark">
+
+<!-- Control sidebar content goes here ->>>
+
+<div class="p-3">
+
+<h5>Title</h5>
+
+<p>Sidebar content</p>
+
+</div>
+
+</aside>
+
+<!--/.control-sidebar ->
+
+<script>
+
+$(document).ready(function() {
+
+// Initial calculation on page load
+
+calculate Final Price();
+
+// Calculate when base price changes
+
+$("#base-price").on('input', function() { }); calculate Final Price();
+
+// Calculate when discount percentage changes
+
+$("#discount-percentage").on('input', function() { }); calculate Final Price();
+
+function calculate FinalPrice() {
+
+var basePrice = parseFloat($("#base-price").val()) || 0
+
+. var discountPercentage = parseFloat($("#discount-percentage"). val()) || 0;
+
+// Calculate discount amount
+
+var discountAmount = basePrice (discountPercentage / 100);
+
+// Calculate final price
+
+var finalPrice = basePrice discountAmount:
+
+// Set the final price value (rounded to 2 decimal places)
+
+$("#final-price").val(finalPrice.toFixed(2));
+}
+
+// Call calculation on page load
+
+calculate Final Price();
+
+});
+
+</script>
+
+<?php
+
+include_once "footer.php";
+
+?>
+
+User Account Form
+
+<?php
+
+try{
+
+Spdo = new PDO("mysql:host=localhost;dbname=pos_db","root","");
+
+lecho "connection Sucessfull";
+
+
+
+Jcatch(PDOException $f)(
+
+echo Sf->getmessage();
+
+//include_once'conectdb.php',
+
+session_start();
+
+if($_SESSION["useremail"]==" OR $SESSION["role"]=="admin"){
+
+header("location:index.php");
+
+}
+ include_once "headeruser.php");
+?>
+</head>
+
+<body class="hold-transition sidebar-mini">
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<a class="navbar-brand" href="#">Admin Dashboard</a>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ml-auto">
+
+<li class="nav-item">
+
+<a class="nav-link" href="logout.php">LOGOUT</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="changepassword.php">Change
+
+</li>
+
+</ul>
+
+Password</a>
+
+</div>
+
+</nav>
+
+<!-- Content Wrapper. Contains page content -->
+
+<div class="content-wrapper">
+
+<!-- Content Header (Page header) -->
+
+<div class="content-header">
+
+<div class="container-fluid">
+
+<div class="row mb-2">
+
+<div class="col-lg-5">
+
+<div class="card">
+
+<div class="card-header">
+
+<h3 class="card-title">Low Stock Product!!</h3>
+
+</div>
+
+<div class="card-body">
+
+<?php
+
+// Query to retrieve items with quantity less than 10
+
+$sql = "SELECT * FROM tbl_product WHERE pstock < 10":
+
+$stmt = $pdo->prepare($sql);
+
+$stmt->execute();
+
+$rowCount = $stmt->rowCount();
+
+if ($rowCount > 0) {
+
+echo '<div class="alert alert-danger">There are'. SrowCount. 'items with quantity less than 10:</div>';
+
+echo '<div class="row">';
+
+while (Srow = $stmt->fetch(PDO::FETCH ASSOC)) {
+
+echo '<div class="col-md-4">';
+
+echo '<div class="alert alert-warning alert-dismissible">'
+
+hidden="true">x</button>': echo '<button type="button" class="close" data-dismiss="alert" aria-
+
+echo '<strong>'.$row['pname'].'</strong> ('.$row['pstock"].in
+
+stock)';
+
+}
+
+echo '</div>';
+
+echo '</div>';
+
+echo '</div>';
+
+} else {
+
+echo '<div class="alert alert-success">All items are in good
+
+quantity.</div>';
+
+}
+
+?>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="card">
+
+<div class="card-header">
+
+<h3 class="card-title">Sales for Today</h3>
+
+</div>
+
+<div class="card-body">
+
+<?php
+
+// Get today's date
+
+$today = date("Y-m-d");
+
+// Query to retrieve sales for today
+
+$sql = "SELECT ti.invoice id, ti.customer name, ti order date.
+
+border_time,
+
+tid.product_name, tid.qty, tid.price, tid.qty" tid.price AS
+
+total_amount
+
+FROM tbl_invoice ti
+
+INNER JOIN table_invoice_details tid ON ti. invoice_id =
+
+tid invoice_id
+
+WHERE ti.order date today":
+
+$stmt = $pdo->prepare($sql);
+
+$stmt->bindParam(":today", Stoday);
+
+$stmt->execute();
+
+$rowCount = $stmt->rowCount();
+
+if ($rowCount > 0) {
+
+echo '<table class="table table-bordered">";
+
+echo '<thead>';
+
+echo '<tr>';
+
+echo '<th>Invoice ID</th>';
+
+echo '<th>Product</th>';
+
+echo '<th>Quantity</th>';
+
+echo '<th>Price</th>';
+
+echo '<th>Total Amount</th>';
+
+echo '</tr>';
+
+echo '</thead>';
+
+echo '<tbody>';
+
+$totalSales = 0; // Initialize the total sales amount
+
+while ($row = $stmt->fetch(PDO::FETCH_ASSOC)) {
+
+echo '<tr>';
+echo '<td>' $row['invoice id'] '</td>';
+
+echo '<td>' $row['product_name'].'</td>';
+
+echo '<td>' $row['qty'] . '</td>';
+
+echo '<td>' $row['price'].'</td>';
+
+echo '<td>'.$row['total_amount'], '</td>';
+
+echo '</tr>';
+
+$totalSales += $row['total_amount']; // Add the total amount to the
+
+total sales
+
+}
+
+echo '</tbody>';
+
+echo '</table>';
+
+// Display the total sales
+
+echo '<div class="mt-3">";
+
+echo '<h4>Total Sales for Today: P. $totalSales. '</h4>';
+
+echo '</div>';
+
+} else {
+
+echo '<p>No sales recorded for today. </p>';
+
+}
+
+?>
+
+</div>
+
+</div>
+
+</div>
+
+</div><!--/.card -->
+
+</div>
+
+<!--/.col-md-6->
+
+<!--/.col-md-6 -->
+
+</div>
+
+<!--/.row->
+
+</div><!--/.container-fluid -->
+
+</div>
+
+<!--/.content -->
+
+<!--/.content-wrapper -->
+
+<<-Control Sidebar -->
+
+<aside class="control-sidebar control-sidebar-dark">
+
+<!-- Control sidebar content goes here ->
+
+<div class="p-3">
+
+<h5>Title</h5>
+
+<p>Sidebar content</p>
+
+</div>
+
+</aside>
+
+</-/.control-sidebar -->
+
+<?php
+
+include_once"footer.php";
+
+?>
+
+TRANSITION MODULE 
+<?php
+try {
+
+$pdo = new PDO("mysql:host=localhost; dbname=pos_db", "root", "");
+
+} catch (PDOException $f) {
+
+echo $f->getMessage();
+
+}
+
+session_start();
+
+}
+
+if ($_SESSION["useremail"] == || $_SESSION["role"] == "user") {
+
+header("location:index.php");
+
+exit: // Add this to stop execution if the user is not authorized
+
+include_once"header.php";
+
+function fill_product($pdo){
+
+$output="";
+
+$select=$pdo->prepare("select * from tbl_product order by pname asc");
+
+$select->execute();
+
+$result=$select->fetchAll();
+
+foreach($result as $row){
+
+$output.='<option value="".$row["pid"]."'">'.$row["pname"]."</option>';
+}
+
+return $output;
+}
+if (isset($_POST["btnsaveorder"])) {
+
+$customer_name = $ POST["txtcustomer"];
+
+Ssubtotal = $ POST["txtsubtotal"];
+
+$tax = $_POST["txttax"];
+
+$discount = $_POST["txtdiscount"]
+
+$total = $_POST["txttotal"];
+
+Spaid = $_POST["txtpaid"];
+
+$due = $_POST["txtdue"];
+
+$payment_type = $_POST["rb"];
+
+$arr_productid = $_POST['productid'];
+
+$arr_productname = $_POST['productname'];
+
+Sarr_stock = $_POST['stock'];
+
+$arr_qty = $_POST['qty'];
+
+Sarr_price = $_POST['price'];
+
+$arr_total = $_POST['total'];
+
+$currentDateTime = date("Y-m-d H:i:s"); // Get the current date and time
+
+Sinsert = $pdo->prepare("INSERT INTO tbl_invoice(customer_name, order_date, order_time, subtotal, tax, discount, total, paid, due, payment_type)
+
+VALUES(:cust, :orderdate, :ordertime, :stotal, :tax, :disc, :total, :paid, :due, :ptype)"); 
+
+Sinsert->bindParam(':cust', Scustomer name);
+
+Sinsert->bindParam(':orderdate', ScurrentDate Time);
+
+Sinsert->bindParam("ordertime', ScurrentDateTime);
+
+Sinsert->bindParam(':stotal', $subtotal);
+
+$insert->bindParam('tax', $tax);
+
+$insert->bindParam(':disc', $discount);
+
+Sinsert->bindParam(':total', $total);
+
+$insert->bindParam(':paid', $paid);
+
+$insert->bindParam(':due', $due):
+
+Sinsert->bindParam(':ptype', $payment_type),
+
+Sinsert->execute();
+
+$invoice_id = $pdo->lastinsertId();
+
+if ($invoice_id != null) {
+
+// Loop to handle products
+
+for ($i = 0; $i<count($arr_productid); $i++) {
+
+$rem_qty = $arr_stock[$i] - Sarr_qty[$i];
+
+if ($rem_qty < 0) {
+
+return "Order is Not Complete":
+
+} else {
+
+$update = $pdo->prepare("UPDATE tbl_product SET pstock =
+
+Srem_qty' WHERE pid = "". $arr_productid[$i]."");
+
+$update->execute();
+
+}
+Sinsert = $pdo->prepare("INSERT INTO table invoice details(invoice id. product id, product name, qty, price, order date, order time) VALUES(:invid. pid, pname, qty, price, orderdate, ordertime)");
+
+$insert->bindParam(":invid", $invoice_id);
+
+Sinsert->bindParam(":pid", $arr productid[$i]);
+
+Sinsert->bindParam(":pname", $arr_productname[$i]);
+
+$insert->bindParam(":qty", Sarr_qty[$i]);
+
+Sinsert->bindParam(":price", Sarr price[$i]);
+
+$insert->bindParam(":orderdate", ScurrentDateTime);
+
+Sinsert->bindParam(":ordertime", $currentDateTime):
+
+}
+
+$insert->execute();
+
+echo '<script type="text/javascript">
+
+function askReceipt() {
+
+var receipt = document.createElement("div");
+
+receipt.innerHTML = "<p style=\'font-size: 18px; margin-bottom: 15px;\'>Do you want a receipt?</p><button id=\'yes\' style='background-color: #4CAF50; color: white; padding: 10px 15px; border: none; margin-right: 10px; cursor: pointer;'>Yes</button><button id=\'no\' style=\"background-color: #f44336; color: white; padding: 10px 15px; border: none; cursor: pointer;\'>No</button>";
+
+receipt.style.position = "fixed";
+
+receipt.style.top = "50%";
+
+receipt.style.left = "50%";
+
+receipt.style.transform = "translate(-50%, -50%)";
+
+receipt.style.backgroundColor = "#fff";
+
+receipt.style.padding = "20px";
+
+receipt.style.border = "1px solid #000";
+
+receipt.style.boxShadow = "0 4px 8px 0 rgba(0, 0, 0, 0.2)";
+
+receipt.style.textAlign="center":
+
+receipt.style.zIndex = "9999":
+
+receipt.style.borderRadius = "8px":
+
+document.body.appendChild(receipt);
+
+document.getElementById("yes").addEventListener("click", function() {
+
+window.location = "orderlist.php";
+
+}); document.body.removeChild(receipt);
+
+document.getElementById("no").addEventListener("click", function() {
+
+window.location = "order.php";
+
+document.body.removeChild(receipt);
+
+});
+
+}
+
+// Call the function when the page loads or when necessary
+
+askReceipt();
+
+</script>';
+}
+}
+<?
+
+<!-- Content Wrapper. Contains page content -->
+
+<div class="content-wrapper">
+
+<!-- Content Header (Page header) -->
+
+<!-- Content Header (Page header) ->
+
+<section class="content-header">
+
+<div class="container-fluid">
+
+<div class="row mb-2">
+
+<div class="col-sm-6">
+
+<h1 class="m-0">Create New Order</h1>
+
+</div><!--/.col->
+
+<div class="col-sm-6">
+
+<ol class="breadcrumb float-sm-right">
+
+<li class="breadcrumb-item"><a href="logout.php">LOGOUT</a></li>
+
+<li class="breadcrumb-item active">Admin Dashboard</li>
+
+</ol>
+
+</div><!--/.col -->
+
+</div><!--/.row ->
+
+</div><!-- /.container-fluid -->
+
+</section>
+
+<section class="content container-fluid">
+
+<div class="card card-warning">
+
+<div class="card-header">
+
+<h3 class="card-title">New Order Form</h3>
+
+</div>
+
+<div class="card-body">
+
+<form role="form" action="" method="post">
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="form-group">
+
+<label for="exampleInputEmail1">Customer Name</label>
+
+<div class="input-group">
+
+<div class="input-group-prepend">
+
+<span class="input-group-text"><i class="fas fa-user"></i></span>
+
+</div>
+
+<input type="text" class="form-control" id="exampleInputEmail1"
+
+placeholder="Enter Name" name="txtcustomer">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="form-group">
+
+<label>Date: </label>
+
+<input type="text" class="form-control" id="orderdate" name="orderdate"
+
+readonly>
+
+</div>
+
+</div>
+
+<div class="col-md-12">
+
+<table id="producttable" class="table table-bordered table-hover">
+
+<thead>
+
+<tr>
+
+<th>No.</th>
+
+<th>Search Product</th>
+
+<th>Stock</th>
+
+<th>Price</th>
+
+<th>Enter Quantity</th>
+
+<th>Total</th>
+
+<th><button type="button" name="add"
+
+class="btn btn-success btn-sm btnadd" ><span class="fas fa-
+
+plus" ></span>
+
+</button></th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="form-group">
+
+<label>Subtotal</label>
+
+
+<!-- Total -->
+<div class="form-group">
+  <label>Total</label>
+  <div class="input-group">
+    <div class="input-group-prepend">
+      <span class="input-group-text">
+        <i class="fas fa-money-bill-alt"></i>
+      </span>
+    </div>
+    <input type="text" class="form-control" name="txtsubtotal" id="txtsubtotal" required readonly>
+  </div>
+</div>
+
+<!-- Tax -->
+<div class="form-group">
+  <label>Tax</label>
+  <div class="input-group">
+    <div class="input-group-prepend">
+      <span class="input-group-text">
+        <i class="fas fa-money-bill-alt"></i>
+      </span>
+    </div>
+    <input type="text" class="form-control" name="txttax" id="txttax" readonly>
+  </div>
+</div>
+
+<!-- Discount -->
+<div class="form-group">
+  <label>Discount</label>
+  <div class="input-group">
+    <div class="input-group-prepend">
+      <span class="input-group-text">
+        <i class="fas fa-money-bill-alt"></i>
+      </span>
+    </div>
+    <input type="text" class="form-control" name="txtdiscount" id="txtdiscount">
+  </div>
+</div>
+
+<input type="text" class="form-control" name="txtdiscount"
+
+id="txtdiscount" required>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-8">
+
+<div class="form-group">
+
+<label>Total</label>
+
+<div class="input-group">
+
+<div class="input-group-prepend">
+
+<span class="input-group-text"><i class="fas fa-
+
+wallet"></i></span>
+
+</div>
+
+<input type="text" class="form-control" name="txttotal" id="txttotal"
+
+required readonly>
+
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label>Cash</label>
+
+<div class="input-group">
+
+<div class="input-group-prepend">
+
+<span class="input-group-text"><i class="fas fa-
+
+wallet"></i></span>
+</div>
+
+<input type="text" class="form-control" name="txtpaid" id="txtpaid" required>
+
+</div>
+</div>
+
+<div class="form-group">
+    <label>Change</label>
+    
+    <div class="input-group">
+        <div class="input-group-prepend">
+            <span class="input-group-text">
+                <i class="fas fa-wallet"></i>
+            </span>
+        </div>
+
+        <input type="text" class="form-control" name="txtdue" id="txtdue" required readonly>
+    </div>
+</div>
+
+<label>Payment Method:</label>
+
+<div class="form-group clearfix">
+    <div class="icheck-primary d-inline">
+        <input type="radio" id="radioPrimary1" name="rb" value="cash" checked>
+        <label for="radioPrimary1">Cash</label>
+    </div>
+</div>
+<hr>
+
+<div align="center">
+
+<input type="submit" id="btnsaveorder" name="btnsaveorder"
+
+value="Save Order" class="btn btn-info">
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!--/.content -->
+
+</div>
+
+<link href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css" rel="stylesheet" />
+
+<script
+
+src="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.min.js"></script>
+
+<script>
+
+$(document).ready(function () {
+
+// Function to format the current date and time
+
+function getCurrentDateTime() {
+
+var now = new Date();
+
+var year = now.getFullYear();
+
+var month = String(now.getMonth() + 1).padStart(2, '0'); // Month is zero-
+
+var day = String(now.getDate()) padStart(2, '0');
+
+var hours = String(now.getHours()) padStart(2, '0');
+
+var minutes = String(now.getMinutes()).padStart(2, '0');
+
+var seconds = String(now.getSeconds()).padStart(2, '0');
+
+return year + '-' + month ++day++ hours + + minutes + '%' +
+
+seconds;
+
+}
+
+// Set the current date and time in the "Date" input field
+
+$("#orderdate").val(getCurrentDateTime());
+});
+
+</script>
+
+<script>
+
+$(document).ready(function () {
+
+// Function to update the "Save Order" button visibility
+
+function updateSaveOrderButtonVisibility() {
+
+var cash = parseFloat($("#txtpaid").val()) || 0;
+
+var total = parseFloat($("#txttotal").val()) || 0;
+
+if (cash >= total) {
+
+$("#btnsaveorder").prop("disabled", false); // Enable the button
+
+} else {
+
+$("#btnsaveorder").prop("disabled", true); // Disable the button
+
+}
+
+W
+
+}
+
+// Add an event listener to the Cash input field to update the button visibility
+
+$("#txtpaid").keyup(function () { updateSaveOrderButtonVisibility();
+
+})
+
+// Initialize the button visibility on page load update SaveOrderButtonVisibility();
+});
+
+</script>
+
+<script>
+
+$(document).ready(function(){
+
+$('.btnadd').click(function(){
+
+var html = ";
+
+html += '<tr>'
+
+html += '<td><input type="hidden" class="form-control pname" name="productname[]"></td>';
+
+html += '<td><select class="form-control productid" name="productid[]" style="width: 250px;"><option value="">Search Product</option><?php echo fill_product($pdo); ?></select></td>';
+
+html += '<td><input type="text" class="form-control stock" name="stock[]" readonly></td>';
+
+html += '<td><input type="text" class="form-control price" name="price[]" readonly></td>';
+
+html += '<td><input type="number" min="1" class="form-control qty" name="qty[]" required></td>';
+
+html += '<td><input type="text" class="form-control total" name="total[]" readonly></td>';
+
+html += '<td><button type="button" class="btn btn-danger btn-sm btntbldit"><span class="fas fa-trash"></span></button></td>';
+
+html += '</tr>';
+
+$producttable tbody").append(html),
+
+Initialize Select2 for the newly added row
+
+var SlastSelect = $(' productid last');
+
+SlastSelect select2();
+
+SlastSelect.trigger('select2:open');
+
+// Use on instead of direct binding to handle dynamic elements
+
+$(document).on('change', 'productid', function(e)(
+
+var productid this value;
+
+var tr = $(this).parent().parent();
+
+if (productid === ") return; // Skip if empty selection
+
+// Check if this product is already in the table
+
+var is Duplicate = false;
+
+var duplicateRow = null;
+
+$('.productid').not(this).each(function() {
+
+}
+
+});
+
+if ($(this).val() == productid) {
+
+is Duplicate = true;
+
+duplicateRow = $(this).parent().parent();
+
+return false; // Break the loop
+
+if (isDuplicate) {
+
+// Alert the user
+
+swal.fire({
+
+title: "Already Added!",
+
+text: "This product is already in your order. Click OK to edit its quantity.",
+
+icon: "info",
+
+confirm Button Text: "OK"
+
+}).then((result) => {
+
+if (result.isConfirmed) {
+
+}
+
+});
+
+// Focus on the quantity field of the existing row
+
+duplicateRow.find('.qty').focus().select();
+
+// Highlight the existing row for visibility
+
+duplicateRow.addClass('bg-warning');
+
+setTimeout(function() {
+
+duplicateRow.removeClass('bg-warning');
+
+}, 3000); // Highlight for 3 seconds
+
+// Clear the selection in the current row
+
+$(this).val(").trigger('change.select2');
+
+// Remove the new row if it's empty (no products selected)
+
+if (tr.find('.pname').val() === ") {
+
+}
+
+tr.remove();
+
+} else {
+
+// If not a duplicate, proceed with normal AJAX call
+
+$.ajax({
+
+url 'getproduct.php',
+
+method: 'get',
+
+data: (myyid: productid),
+
+success function(data) {
+
+tr.find("pname").val(data["pname"]):
+
+tr.find("stock").val(data["pstock"]);
+
+tr.find(".price").val(data["saleprice"]);
+
+tr.find(".qty").val(1);
+
+tr.find("total").val(tr.find(".qty").val() tr.find(".price").val());
+
+calculate(0, 0);
+
+      }
+
+    });
+ 
+   }
+
+ });
+
+});
+
+// Unbind the event first to prevent duplicate handlers
+
+$(document).off('change', 'productid');
+
+$("#producttable").delegate(".qty","keyup change", function(){
+
+var quantity = $(this);
+
+var tr=$(this).parent().parent();
+
+if((quantity.val()-0)> (tr.find(".stock").val()-0)){
+
+swal.fire("warning!", "Insufficient Number of Stock!!");
+
+quantity.val(1);
+
+tr.find(".total").val(quantity.val() tr.find(".price").val());
+
+calculate(0.0);
+
+}else{
+
+}
+
+tr.find(".total").val(quantity.val() tr.find(".price").val());
+
+calculate(0,0);
+   }
+});
+
+// Add this code within your existing JavaScript code
+
+$("#txtdiscount").keyup(function(){
+
+var discount = parseFloat($(this).val()) || 0;
+
+calculate(discount, 0);
+
+});
+
+$("#txtpaid").keyup(function(){
+
+var paid = parseFloat($(this).val()) || 0;
+
+var discount = parseFloat($("#txtdiscount").val()) || 0;
+
+calculate(discount, paid);
+
+function calculate(dis, paid) {
+
+var subtotal = 0;
+
+var tax = 0;
+
+
+
+
+var discount = dis;
+
+var net_total = 0;
+
+var paid_amt = paid;
+
+var due = 0;
+
+$(".total").each(function () {
+
+});
+
+subtotal = subtotal + ($(this).val() 1);
+
+tax=0.12 subtotal;
+
+net_total subtotal - tax;
+
+net_total = net_total - discount;
+
+due = net_total - paid_amt;
+
+// Calculate the change
+
+var change = paid_amt - net_total;
+
+$("#txtsubtotal").val(subtotal.toFixed(2));
+
+$("#txttax").val(tax.toFixed(2));
+
+$("#txttotal").val(net_total.toFixed(2));
+
+$("#txtdiscount").val(discount.toFixed(2));
+
+$("#txtdue").val(due.toFixed(2));
+
+// Display the change in the "Change" input field
+
+$("#txtdue").val(change.toFixed(2));
+}
+
+$("#txtdiscount").keyup(function(){
+
+var discount = $(this).val();
+
+calculate(discount,0);
+
+});
+
+$("#txtpaid") keyup(function(){
+
+var paid $(this).val();
+
+var discount =$("#txtdiscount").val();
+
+calculate(discount,paid);
+
+});
+
+</script>
+
+<script>
+
+$(document).on("click",".btntbldit", function(){
+
+$(this).closest('tr').remove();
+
+calculate(0,0);
+
+$("#txtpaid").val(0);
+
+   });
+});
+
+</script>
+
+<script>
+
+$(function () {
+
+//Initialize Select2 Elements
+
+$('.select2').select2()
+
+//Initialize Select2 Elements
+
+$('.select2bs4').select2({
+
+theme: 'bootstrap4'
+
+})
+
+etimepicker({
+
+});
+
+</script>
+
+<script>
+
+$(document).ready(function(){
+
+$("#reservationdate").datetimepicker({pickTime: true });
+
+});
+
+</script>
+
+<!-Control Sidebar -->
+
+<aside class="control-sidebar control-sidebar-dark">
+
+<!-- Control sidebar content goes here -->
+
+<div class="p-3">
+
+<h5>Title</h5>
+
+<p>Sidebar content</p>
+
+</div>
+
+</aside>
+
+<!--/.control-sidebar ->
+<?php
+
+include_once"footer.php";
+
+?>
+
+
+
+
+
